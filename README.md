@@ -1,6 +1,12 @@
-# 💫 About Me:
-🔭 I’m currently building scalable full-stack applications and exploring how large-scale systems are designed.<br><br>👯 I’m looking to collaborate on impactful open-source projects, developer tools, and AI-powered applications.<br><br>🤝 I’m looking for help with distributed systems, system design, and performance optimization.<br><br>🌱 I’m currently learning Data Structures & Algorithms, System Design, Cloud Computing, and Software Engineering at scale.<br><br>💬 Ask me about C++, Java, Web Development, DSA, and building projects from scratch.<br><br>⚡ Fun fact: I don't count lines of code—I count problems solved.<br>
+# Hi, I'm Abhichandra M Bose 👋
 
+**Building with software, AI and robotics.**
+
+I enjoy turning ideas into working systems, from UGV perception and navigation to plant-disease classification and full-stack applications.
+
+## About me
+
+🔭 Exploring computer vision, machine learning and autonomous systems<br>🌱 Learning data structures, system design, cloud computing and software engineering<br>🤝 Open to collaborating on open-source projects and AI-powered applications<br>💬 Ask me about C++, Java, web development and building projects from scratch
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhicbm10@gmail.com) 
